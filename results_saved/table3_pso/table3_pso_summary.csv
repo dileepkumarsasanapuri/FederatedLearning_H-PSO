@@ -1,0 +1,5 @@
+Dataset,PSO Variant,Best Global AUC,Final Global AUC,Avg Client AUC,Convergence Round,Avg Round Time (s)
+Edge-IIoT,Flat PSO,0.998,0.998,0.884,4,0.016
+Edge-IIoT,Hierarchical PSO,1.0,0.976,0.829,8,0.016
+TON-IoT,Flat PSO,1.0,0.829,0.819,8,0.019
+TON-IoT,Hierarchical PSO,0.981,0.953,0.754,1,0.019

@@ -1,0 +1,9 @@
+tensorflow
+flwr
+spektral
+numpy
+pandas
+scikit-learn
+networkx
+matplotlib
+tqdm

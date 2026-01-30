@@ -1,0 +1,9 @@
+Dataset,Method Variant,RL,PSO,Best Global AUC,Final Global AUC,Avg Client AUC,Avg Round Time (s)
+Edge-IIoT,FedAvg (GAT),❌,❌,0.816,0.782,0.761,0.01
+Edge-IIoT,RL only,✅,❌,0.725,0.658,0.676,0.01
+Edge-IIoT,PSO only,❌,✅,1.0,1.0,0.577,0.01
+Edge-IIoT,Full (RL + PSO),✅,✅,0.993,0.99,0.878,0.01
+TON-IoT,FedAvg (GAT),❌,❌,0.911,0.91,0.751,0.01
+TON-IoT,RL only,✅,❌,0.883,0.883,0.779,0.01
+TON-IoT,PSO only,❌,✅,1.0,0.939,0.718,0.01
+TON-IoT,Full (RL + PSO),✅,✅,0.939,0.898,0.656,0.02

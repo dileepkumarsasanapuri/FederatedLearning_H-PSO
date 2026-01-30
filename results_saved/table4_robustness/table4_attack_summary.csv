@@ -1,0 +1,3 @@
+Dataset,Attack Type,Final Global AUC (%)
+Edge-IIoT,Label Flipping,97.0
+TON-IoT,Backdoor,95.66

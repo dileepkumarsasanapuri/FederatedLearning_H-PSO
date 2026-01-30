@@ -1,0 +1,9 @@
+Dataset,Poisoned Clients (%),Best Global AUC (%),Final Global AUC (%)
+Edge-IIoT,0%,99.98,99.98
+Edge-IIoT,10%,99.98,88.57
+Edge-IIoT,20%,99.98,99.98
+Edge-IIoT,40%,99.98,97.65
+TON-IoT,0%,98.15,87.24
+TON-IoT,10%,97.51,80.69
+TON-IoT,20%,99.98,91.18
+TON-IoT,40%,97.51,80.69
